@@ -1,0 +1,6 @@
+{
+  "name": "AI Storyboard Generator",
+  "description": "Premium AI Storyboard & Script Generator app featuring a dark metallic theme, Two-Stage AI pipeline and local restoration engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
